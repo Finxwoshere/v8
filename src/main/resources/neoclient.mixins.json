@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.neoclient.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EntityMixin", "MouseMixin", "CameraMixin", "GameRendererMixin"],
+  "injectors": { "defaultRequire": 0 }
+}

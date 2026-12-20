@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "neoclient",
+  "version": "${version}",
+  "name": "VantaClient",
+  "description": "VantaClient - a glass-UI legit client: HUD, camera tools, Spotify, waypoints, donation alerts, auctions and cosmetics.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["neoclient.mixins.json"],
+  "entrypoints": { "client": ["dev.neoclient.NeoClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

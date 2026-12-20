@@ -1,0 +1,8 @@
+{
+  "key.neoclient.zoom": "Zoom (hold)",
+  "key.neoclient.menu": "Open NeoClient menu",
+  "key.neoclient.freecam": "Toggle Freecam",
+  "key.neoclient.freelook": "Freelook (hold or toggle)",
+  "key.neoclient.waypoints": "Open waypoint manager",
+  "key.category.neoclient.keys": "NeoClient"
+}

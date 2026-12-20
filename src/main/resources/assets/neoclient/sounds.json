@@ -1,0 +1,6 @@
+{
+  "gun.cock":    { "sounds": ["neoclient:gun/cock"] },
+  "gun.draw":    { "sounds": ["neoclient:gun/draw"] },
+  "gun.inspect": { "sounds": ["neoclient:gun/inspect"] },
+  "gun.equip":   { "sounds": ["neoclient:gun/equip"] }
+}
